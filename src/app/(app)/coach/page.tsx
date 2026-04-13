@@ -1,12 +1,14 @@
 'use client'
 
-import { useState, useCallback } from 'react'
+import { useState, useCallback, useEffect } from 'react'
+import { useSearchParams } from 'next/navigation'
 import { useChat } from '@/hooks/useChat'
 import ChatWindow from '@/components/coach/ChatWindow'
 import ChatInput from '@/components/coach/ChatInput'
 import ScenarioSelector from '@/components/coach/ScenarioSelector'
 import type { Scenario } from '@/types/chat'
 import { SCENARIO_OPTIONS } from '@/types/chat'
+import { getCaseById } from '@/lib/cases-data'
 import { RotateCcw, Play } from 'lucide-react'
 
 function generateSessionId() {
@@ -14,19 +16,32 @@ function generateSessionId() {
 }
 
 export default function CoachPage() {
-  const [scenario, setScenario] = useState<Scenario>('general')
+  const searchParams = useSearchParams()
+  const caseParam = searchParams.get('case')
+  const preloadedCase = caseParam ? getCaseById(caseParam) : null
+
+  const [scenario, setScenario] = useState<Scenario>('problem-solving')
   const [sessionId, setSessionId] = useState(() => generateSessionId())
   const [started, setStarted] = useState(false)
 
   const { messages, isStreaming, sendMessage, clearMessages } = useChat(scenario, sessionId)
 
+  // Auto-start if a case was passed via URL
+  useEffect(() => {
+    if (preloadedCase && !started) {
+      setScenario('problem-solving')
+    }
+  }, [preloadedCase, started])
+
   const startSession = useCallback(() => {
     clearMessages()
     setStarted(true)
-    // Trigger the coach to open the session
     const scenarioOption = SCENARIO_OPTIONS.find((o) => o.value === scenario)
-    sendMessage(`[START_SESSION] Please begin the ${scenarioOption?.label ?? 'coaching'} session now.`)
-  }, [clearMessages, sendMessage, scenario])
+    const caseContext = preloadedCase
+      ? ` Use this specific case: "${preloadedCase.title}". Problem: ${preloadedCase.problemStatement}`
+      : ''
+    sendMessage(`[START_SESSION] Please begin the ${scenarioOption?.label ?? 'coaching'} session now.${caseContext}`)
+  }, [clearMessages, sendMessage, scenario, preloadedCase])
 
   const resetSession = useCallback(() => {
     clearMessages()
@@ -81,6 +96,17 @@ export default function CoachPage() {
             </div>
           </div>
 
+          {/* Case banner */}
+          {preloadedCase && !started && (
+            <div className="mb-3 bg-violet-600/10 border border-violet-500/25 rounded-xl px-4 py-2.5 flex items-center gap-2">
+              <span className="text-lg">🧩</span>
+              <div>
+                <p className="text-violet-300 text-xs font-semibold">{preloadedCase.title}</p>
+                <p className="text-slate-500 text-xs">Click Start Session to practice this case</p>
+              </div>
+            </div>
+          )}
+
           <ScenarioSelector value={scenario} onChange={handleScenarioChange} />
 
           {activeScenario && (
@@ -97,7 +123,9 @@ export default function CoachPage() {
         <div className="flex-shrink-0 px-6 py-4 border-t border-slate-800">
           {!started ? (
             <div className="text-center py-4">
-              <p className="text-slate-600 text-sm mb-3">Select a scenario and click <strong className="text-slate-400">Start Session</strong> to begin</p>
+              <p className="text-slate-600 text-sm mb-3">
+                Select a scenario and click <strong className="text-slate-400">Start Session</strong> to begin
+              </p>
             </div>
           ) : (
             <ChatInput onSend={sendMessage} disabled={isStreaming} />

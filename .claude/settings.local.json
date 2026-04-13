@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$PATH:/usr/local/bin:/opt/homebrew/bin:/usr/bin\")",
+      "Read(//Users/meghnavadapalli/.nvm/versions/**)",
+      "Read(//Users/meghnavadapalli/.volta/**)",
+      "Read(//usr/local/lib/**)",
+      "Read(//Users/meghnavadapalli/**)",
+      "WebSearch",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[0]['text'][8000:18000]\\)\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[0]['text'][18000:]\\)\")"
+    ]
+  }
+}

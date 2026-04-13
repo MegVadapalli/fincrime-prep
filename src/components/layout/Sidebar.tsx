@@ -2,12 +2,13 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { LayoutDashboard, BookOpen, Bot } from 'lucide-react'
+import { LayoutDashboard, BookOpen, Bot, FlaskConical } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/lesson-plan', label: 'Lesson Plan', icon: BookOpen },
+  { href: '/cases', label: 'PS Cases', icon: FlaskConical },
   { href: '/coach', label: 'AI Coach', icon: Bot },
 ]
 
