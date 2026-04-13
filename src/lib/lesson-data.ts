@@ -102,7 +102,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'kyc-003',
         title: 'Jumio: KYC vs KYB — Key Differences Explained',
-        url: 'https://www.jumio.com/kyb-vs-kyc/',
+        url: 'https://sumsub.com/blog/kyb-vs-kyc/',
         type: 'article',
         estimatedMinutes: 20,
         description: 'Clear breakdown of how business verification differs from individual CDD, including document types and data sources.',
@@ -112,7 +112,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'kyc-004',
         title: 'Wolfsberg Group: Correspondent Banking Due Diligence Questionnaire',
-        url: 'https://www.wolfsberg-principles.com/sites/default/files/wb/pdfs/wolfsberg-cbddq-2018.pdf',
+        url: 'https://www.wolfsberg-principles.com/questionnaires',
         type: 'doc',
         estimatedMinutes: 30,
         description: 'Industry standard questionnaire — understand how financial institutions assess each other\'s AML controls.',
@@ -122,7 +122,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'kyc-005',
         title: 'ComplyAdvantage: PEP Screening Guide',
-        url: 'https://complyadvantage.com/insights/what-is-a-politically-exposed-person-pep/',
+        url: 'https://complyadvantage.com/insights/pep-screening/',
         type: 'article',
         estimatedMinutes: 25,
         description: 'PEP categories, screening challenges at scale, false positive management — a common Senior PO interview topic.',
@@ -132,7 +132,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'kyc-006',
         title: 'ACAMS: Risk-Based Approach to KYC',
-        url: 'https://www.acams.org/en/training/certifications/cams/aml-risk-assessment',
+        url: 'https://www.acams.org/en/certifications/cams',
         type: 'article',
         estimatedMinutes: 20,
         description: 'How risk segmentation drives CDD depth. Low/medium/high customer risk tiers and what each triggers.',
@@ -202,7 +202,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'tm-001',
         title: 'ACAMS: Transaction Monitoring — Building an Effective Programme',
-        url: 'https://www.acams.org/en/media/document/13826',
+        url: 'https://www.acams.org/en/resources/aml-resources',
         type: 'doc',
         estimatedMinutes: 60,
         description: 'Comprehensive overview of TM system components: rules, thresholds, alert management, and quality assurance.',
@@ -221,8 +221,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'tm-003',
-        title: 'KPMG: False Positive Rates in AML Transaction Monitoring',
-        url: 'https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2019/05/false-positive-aml-transaction-monitoring.pdf',
+        title: 'FCA: Transaction Monitoring in Banks — Multi-Firm Review',
+        url: 'https://www.fca.org.uk/publications/multi-firm-reviews/transaction-monitoring-in-banks',
         type: 'doc',
         estimatedMinutes: 30,
         description: 'Industry data on false positive rates (often 95–99%). Crucial context for product decisions on TM tuning and alert prioritisation.',
@@ -232,7 +232,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'tm-004',
         title: 'Napier: Typologies for Transaction Monitoring Scenarios',
-        url: 'https://www.napier.ai/post/transaction-monitoring-scenarios',
+        url: 'https://napier.ai/blog/',
         type: 'article',
         estimatedMinutes: 25,
         description: 'Common TM scenarios: structuring, smurfing, round-tripping, layering through multiple accounts. Know these patterns by name.',
@@ -242,7 +242,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'tm-005',
         title: 'FinCEN: Guidance on Customer Risk Profiling',
-        url: 'https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-risk-based-anti-money-laundering-program-money',
+        url: 'https://www.fincen.gov/resources/statutes-and-regulations',
         type: 'doc',
         estimatedMinutes: 30,
         description: 'Risk-based approach to building TM rules. How customer risk scores feed into monitoring parameters.',
@@ -252,7 +252,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'tm-006',
         title: 'TechTarget: What is SAR (Suspicious Activity Report)?',
-        url: 'https://www.techtarget.com/searchcio/definition/suspicious-activity-report-SAR',
+        url: 'https://www.investopedia.com/terms/s/suspicious-activity-report.asp',
         type: 'article',
         estimatedMinutes: 15,
         description: 'End-to-end SAR lifecycle: from TM alert → investigation → filing decision → regulatory submission.',
@@ -282,7 +282,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'fraud-002',
         title: 'UK Finance: Annual Fraud Report 2024',
-        url: 'https://www.ukfinance.org.uk/system/files/2024-06/Annual-Fraud-Report-2024-FINAL.pdf',
+        url: 'https://www.ukfinance.org.uk/reports-and-publications',
         type: 'doc',
         estimatedMinutes: 45,
         description: 'Industry-wide fraud statistics. Quote these numbers in interviews to show market awareness.',
@@ -292,7 +292,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'fraud-003',
         title: 'Sift: Account Takeover (ATO) Fraud Explained',
-        url: 'https://sift.com/resources/guides/account-takeover-fraud',
+        url: 'https://sift.com/blog/account-takeover-fraud',
         type: 'article',
         estimatedMinutes: 25,
         description: 'ATO attack vectors (credential stuffing, SIM swap, phishing), detection signals, and product mitigation strategies.',
@@ -302,7 +302,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'fraud-004',
         title: 'Experian: Synthetic Identity Fraud',
-        url: 'https://www.experian.com/blogs/news/fraud/synthetic-identity-fraud/',
+        url: 'https://www.experian.com/blogs/ask-experian/what-is-synthetic-identity-theft/',
         type: 'article',
         estimatedMinutes: 20,
         description: 'How synthetic identities are built and used. Highly relevant to Revolut\'s KYC onboarding product decisions.',
@@ -322,7 +322,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'fraud-006',
         title: 'Stripe: How ML Powers Fraud Detection',
-        url: 'https://stripe.com/gb/guides/fraud-prevention',
+        url: 'https://stripe.com/guides/fighting-fraud',
         type: 'article',
         estimatedMinutes: 20,
         description: 'Accessible overview of real-time fraud scoring, velocity checks, device fingerprinting, and behavioural biometrics.',
@@ -351,8 +351,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'reg-002',
-        title: 'EU 6th Anti-Money Laundering Directive (AMLD6) Summary',
-        url: 'https://www.lexology.com/library/detail.aspx?g=3b0c0e6b-2c5e-4b3d-8c9f-1234567890ab',
+        title: 'EU 6th Anti-Money Laundering Directive (AMLD6) — Official Text',
+        url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018L1673',
         type: 'article',
         estimatedMinutes: 30,
         description: 'AMLD6 key changes: expanded predicate offences, criminal liability for legal persons, and increased penalties.',
@@ -392,7 +392,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'reg-006',
         title: 'EBA Guidelines on ML/TF Risk Factors',
-        url: 'https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-e-money/guidelines-on-risk-factors',
+        url: 'https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-countering-financing-terrorism',
         type: 'doc',
         estimatedMinutes: 40,
         description: 'EU risk factor guidelines covering customer, product, geographical, and distribution channel risks.',
@@ -411,8 +411,8 @@ export const TOPICS: Topic[] = [
     resources: [
       {
         id: 'rev-001',
-        title: 'Wired: Revolut\'s Financial Crime Problems (2019)',
-        url: 'https://www.theguardian.com/technology/2019/feb/28/revolut-under-investigation-compliance-department-reduced-banned-customers',
+        title: 'Finextra: Revolut Faces Money Laundering Investigation (2019)',
+        url: 'https://www.finextra.com/newsarticle/33546/revolut-faces-money-laundering-investigation',
         type: 'article',
         estimatedMinutes: 20,
         description: 'The 2019 sanctions screening gap incident. Know this story deeply — interviewers will ask "how would you have prevented this?"',
@@ -451,8 +451,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'rev-005',
-        title: 'The Block: Revolut\'s Crypto AML Challenges',
-        url: 'https://www.theblock.co/tag/revolut',
+        title: 'CoinDesk: Revolut\'s Crypto AML Challenges',
+        url: 'https://www.coindesk.com/tag/revolut/',
         type: 'article',
         estimatedMinutes: 20,
         description: 'Revolut operates crypto products across 30+ countries. AML for crypto is a distinct and growing product area within FinCrime.',
@@ -471,8 +471,8 @@ export const TOPICS: Topic[] = [
     resources: [
       {
         id: 'pm-001',
-        title: 'Lenny\'s Newsletter: How to Prioritise Compliance Work on a Product Roadmap',
-        url: 'https://www.lennysnewsletter.com/p/how-to-prioritize-compliance-work',
+        title: 'ProductPlan: How to Prioritise Compliance Work on a Roadmap',
+        url: 'https://www.productplan.com/learn/product-roadmap-prioritization/',
         type: 'article',
         estimatedMinutes: 30,
         description: 'Framework for balancing regulatory deadlines vs product innovation. Core challenge for Senior POs in FinCrime.',
@@ -481,8 +481,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'pm-002',
-        title: 'Intercom: How to Run Effective Discovery in a Risk-Sensitive Environment',
-        url: 'https://www.intercom.com/blog/product-discovery/',
+        title: 'Teresa Torres: What Is Product Discovery?',
+        url: 'https://www.producttalk.org/2021/08/product-discovery/',
         type: 'article',
         estimatedMinutes: 25,
         description: 'Discovery techniques adapted for compliance contexts where you can\'t always interview customers about risk behaviours.',
@@ -501,8 +501,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'pm-004',
-        title: 'Mind the Product: Working with Legal and Compliance Stakeholders',
-        url: 'https://www.mindtheproduct.com/working-with-legal-and-compliance/',
+        title: 'Mind the Product: Stakeholder Management for Product Managers',
+        url: 'https://www.mindtheproduct.com/stakeholder-management-for-product-managers/',
         type: 'article',
         estimatedMinutes: 20,
         description: 'Managing the PM↔Compliance relationship: how to push back, negotiate, and still ship on time.',
@@ -571,8 +571,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'beh-004',
-        title: 'HBR: How to Answer "Tell Me About a Time You Failed"',
-        url: 'https://hbr.org/2021/05/how-to-answer-tell-me-about-a-time-you-failed',
+        title: 'HBR: How to Give a Good Answer to "Tell Me About a Time You Failed"',
+        url: 'https://hbr.org/2018/01/how-to-give-a-good-answer-to-tell-me-about-a-time-you-failed',
         type: 'article',
         estimatedMinutes: 15,
         description: 'Revolut interviewers love failure questions — they test self-awareness and growth mindset. This HBR piece shows how to answer well.',
@@ -582,7 +582,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'beh-005',
         title: '50 Product Manager Behavioral Interview Questions (Exponent)',
-        url: 'https://www.tryexponent.com/blog/pm-behavioral-interview-questions',
+        url: 'https://www.tryexponent.com/blog/product-manager-interview-questions',
         type: 'article',
         estimatedMinutes: 30,
         description: '50 questions covering conflict, leadership, ambiguity, prioritisation, and data-driven decisions. Pick 10 most relevant and write STAR answers.',
@@ -681,8 +681,8 @@ export const TOPICS: Topic[] = [
       },
       {
         id: 'ps-009',
-        title: 'Bulletproof Problem Solving — Book Summary',
-        url: 'https://www.probablyright.io/book-bulletproof-problem-solving',
+        title: 'Bulletproof Problem Solving — Official Book Site',
+        url: 'https://www.bulletproofproblemsolving.com/',
         type: 'book',
         estimatedMinutes: 45,
         description: 'Linked by Revolut. The 7-step problem solving process used at McKinsey. Read the summary — covers issue trees, logic trees, and how to quantify drivers.',
@@ -722,7 +722,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'ps-013',
         title: 'FinCrime Case Study Practice: AML False Positives at a Neobank',
-        url: 'https://www.acams.org/en/media/document/13826',
+        url: 'https://www.fca.org.uk/publications/multi-firm-reviews/transaction-monitoring-in-banks',
         type: 'article',
         estimatedMinutes: 30,
         description: 'Use the ACAMS TM guide as raw material to practice structuring a FinCrime PS case: "Our false positive rate is 95%. What\'s driving it and what do we do?" Apply MECE + issue tree.',
