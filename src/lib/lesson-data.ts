@@ -412,7 +412,7 @@ export const TOPICS: Topic[] = [
       {
         id: 'rev-001',
         title: 'Wired: Revolut\'s Financial Crime Problems (2019)',
-        url: 'https://www.wired.co.uk/article/revolut-sanctions',
+        url: 'https://www.theguardian.com/technology/2019/feb/28/revolut-under-investigation-compliance-department-reduced-banned-customers',
         type: 'article',
         estimatedMinutes: 20,
         description: 'The 2019 sanctions screening gap incident. Know this story deeply — interviewers will ask "how would you have prevented this?"',
